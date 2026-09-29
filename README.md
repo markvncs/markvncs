@@ -1,10 +1,8 @@
 # Marcus Vinícius Guedes Morais
 
-# Estudante de Engenharia de Computação | Desenvolvedor Back-End & Pesquisador
+# Estudante de Engenharia de Computação | Desenvolvedor Back-End
 
 Estudante de Engenharia de Computação na Universidade de Brasília (UnB). Atuo no desenvolvimento de soluções robustas de software, com foco em back-end, e atualmente desenvolvo pesquisa explorando Inteligência Artificial e Visão Computacional.
-
-Meu foco é construir APIs escaláveis, estruturar integrações de dados eficientes e aplicar modelos de machine learning para resolver problemas reais.
 
 ---
 
@@ -36,7 +34,7 @@ Projeto de hardware utilizando o microcontrolador MSP430. O sistema integra sens
 ---
 
 ## 📚 Atualmente aprofundando em:
-Integração de APIs | Web Scraping & Extração de Dados | Arquitetura de Software | Machine Learning | Visão Computacional
+Arquitetura de Software | Web Scraping & Extração de Dados | Machine Learning | Visão Computacional
 
 ---
 
