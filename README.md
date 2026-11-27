@@ -23,4 +23,4 @@ Detecção em tempo real de defeitos de solda em placas de circuito impresso usa
 JavaScript a fundo · Python · SQL e otimização de consultas · HTTP e sockets · Concorrência e transações
 
 ## Contato
-[LinkedIn](https://linkedin.com/in/SEU-USUARIO) · seu.email@exemplo.com
+[LinkedIn](https://www.linkedin.com/in/marcus-morais-4574a2344/)
